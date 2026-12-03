@@ -1,24 +1,512 @@
 <!DOCTYPE html>
 <html lang="es">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Bootstrap demo</title>
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
-      crossorigin="anonymous"
-    />
-  </head>
-  <body>
-    <navbar></navbar>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <footer></footer>
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
-      crossorigin="anonymous"
-    ></script>
+    <title>Aprende Informática FP</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        background-color: white;
+        font-family: system-ui, -apple-system, sans-serif;
+      }
+
+      /* CONTENEDOR PRINCIPAL */
+      .contenedor {
+        border: 2px solid #444;
+        border-radius: 20px;
+        padding: 12px;
+        margin-top: 20px;
+        margin-bottom: 20px;
+      }
+
+      /* NAVBAR */
+      .navbar {
+        background-color: #b9dafa;
+        border: 1px solid #8bbbe5;
+        border-radius: 10px;
+        padding: 8px;
+      }
+
+      .navbar-brand {
+        background-color: #91cef5;
+        border: 1px solid #6bb5e8;
+        border-radius: 8px;
+        padding: 6px 16px;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-weight: 700;
+        color: #1e4e79;
+      }
+
+      .navbar-brand:hover {
+        color: #1e4e79;
+        background-color: #82c4ee;
+      }
+
+      .nav-link {
+        background-color: white;
+        border: 1px solid #aaa;
+        border-radius: 8px;
+        margin: 3px;
+        padding: 7px 15px !important;
+        color: #333;
+        font-weight: 500;
+        cursor: pointer;
+        transition: all 0.2s ease;
+      }
+
+      .nav-link:hover {
+        background-color: #f0f7ff;
+        border-color: #70aee0;
+      }
+
+      .nav-link.active {
+        background-color: #438ac5;
+        border-color: #2f6fa3;
+        color: white !important;
+      }
+
+      .btn-entrar {
+        background-color: white;
+        border: 1px solid #70aee0;
+        color: #438ac5;
+        font-weight: 500;
+      }
+
+      .btn-entrar:hover {
+        background-color: #eef6fc;
+        color: #2c6ea5;
+      }
+
+      .btn-registro {
+        background-color: #a7efba;
+        border: 1px solid #64c982;
+        color: #319c55;
+        font-weight: 500;
+      }
+
+      .btn-registro:hover {
+        background-color: #8ee6a6;
+        color: #237c41;
+      }
+
+      /* PRESENTACION */
+      .presentacion {
+        background-color: #f0f1f3;
+        border: 1px solid #aaa;
+        border-radius: 25px;
+        padding: 20px;
+        margin-top: 15px;
+      }
+
+      .imagen-principal {
+        background-color: #d3baff;
+        border: 1px solid #a77be9;
+        border-radius: 25px;
+        min-height: 130px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #6b3eb3;
+        padding: 15px;
+      }
+
+      .btn-comenzar {
+        background-color: #a9d8fa;
+        border: 1px solid #6bb5e8;
+        color: #2b6ca3;
+        font-weight: 500;
+      }
+
+      .btn-comenzar:hover {
+        background-color: #8ec9f5;
+      }
+
+      .btn-saber {
+        background-color: white;
+        border: 1px solid #70aee0;
+        color: #438ac5;
+        font-weight: 500;
+      }
+
+      .btn-saber:hover {
+        background-color: #f0f7ff;
+      }
+
+      /* TARJETAS DE CURSOS */
+      .curso {
+        border: 1px solid #aaa;
+        border-radius: 20px;
+        padding: 14px;
+        height: 100%;
+        background-color: white;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      .imagen-curso {
+        height: 85px;
+        border-radius: 14px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 12px;
+      }
+
+      .azul {
+        background-color: #a9d8fa;
+        border: 1px solid #6bb5e8;
+        color: #276496;
+      }
+
+      .verde {
+        background-color: #a7efba;
+        border: 1px solid #64c982;
+        color: #237a3e;
+      }
+
+      .naranja {
+        background-color: #ffdda0;
+        border: 1px solid #e8b64e;
+        color: #9e6c0d;
+      }
+
+      .btn-curso {
+        background-color: #a9d8fa;
+        border: 1px solid #6bb5e8;
+        color: #2b6ca3;
+        font-weight: 500;
+      }
+
+      .btn-curso:hover {
+        background-color: #8ec9f5;
+      }
+
+      .btn-col {
+        background-color: #fff0b9;
+        border: 1px solid #e5bd52;
+        color: #9c7411;
+      }
+
+      /* FOOTER */
+      footer {
+        background-color: #e9eaed;
+        border: 1px solid #aaa;
+        border-radius: 12px;
+        text-align: center;
+        padding: 10px;
+        margin-top: 15px;
+        color: #666;
+        font-size: 0.9rem;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container contenedor">
+      <!-- NAVBAR -->
+      <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+          <!-- BRAND CON ICONO -->
+          <a
+            class="navbar-brand"
+            href="#"
+            onclick="mostrarSeccion('inicio'); return false;"
+          >
+            <svg
+              width="26"
+              height="26"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+              <line x1="8" y1="21" x2="16" y2="21"></line>
+              <line x1="12" y1="17" x2="12" y2="21"></line>
+              <polyline points="7 8 10 11 7 14"></polyline>
+              <line x1="13" y1="14" x2="17" y2="14"></line>
+            </svg>
+            <span>FP Aulas</span>
+          </a>
+
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menu"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav me-auto">
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  id="nav-inicio"
+                  href="#"
+                  onclick="mostrarSeccion('inicio'); return false;"
+                  >Inicio</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link"
+                  id="nav-cursos"
+                  href="#"
+                  onclick="mostrarSeccion('cursos'); return false;"
+                  >Cursos</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link"
+                  id="nav-contacto"
+                  href="#"
+                  onclick="mostrarSeccion('contacto'); return false;"
+                  >Contacto</a
+                >
+              </li>
+            </ul>
+
+            <div class="d-flex gap-2 mt-2 mt-lg-0">
+              <button class="btn btn-entrar">Entrar</button>
+              <button class="btn btn-registro">Registro</button>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <!-- ======================================================= -->
+      <!-- SECCIÓN 1: INICIO                                       -->
+      <!-- ======================================================= -->
+      <div id="seccion-inicio">
+        <!-- PRESENTACION PRINCIPAL -->
+        <section class="presentacion">
+          <div class="row align-items-center g-3">
+            <div class="col-md-8">
+              <h2>Aprende informática de FP</h2>
+              <p class="mb-3">Cursos prácticos de SMR, DAW e ASIR</p>
+
+              <button
+                class="btn btn-comenzar me-1"
+                onclick="mostrarSeccion('cursos')"
+              >
+                Comenzar
+              </button>
+              <button
+                class="btn btn-saber"
+                onclick="mostrarSeccion('contacto')"
+              >
+                Saber más
+              </button>
+            </div>
+
+            <div class="col-md-4">
+              <div class="imagen-principal">
+                <svg
+                  width="88"
+                  height="88"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                  <path d="M8 21h8"></path>
+                  <path d="M12 17v4"></path>
+                  <path d="m7 9 3 2.5L7 14"></path>
+                  <path d="M13 14h4"></path>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TARJETAS DE CURSOS -->
+        <section class="mt-3">
+          <div class="row g-3">
+            <!-- CURSO 1 -->
+            <div class="col-12 col-md-4">
+              <div class="curso">
+                <div>
+                  <div class="imagen-curso azul">
+                    <svg
+                      width="46"
+                      height="46"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                      <line x1="3" y1="9" x2="21" y2="9"></line>
+                      <line x1="3" y1="15" x2="21" y2="15"></line>
+                      <line x1="9" y1="9" x2="9" y2="21"></line>
+                      <line x1="15" y1="9" x2="15" y2="21"></line>
+                    </svg>
+                  </div>
+                  <h5>Ofimática</h5>
+                  <p>Follas de cálculo</p>
+                </div>
+                <div>
+                  <button
+                    class="btn btn-sm btn-curso"
+                    onclick="mostrarSeccion('cursos')"
+                  >
+                    Ver curso
+                  </button>
+                  <button class="btn btn-sm btn-col">col-4</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- CURSO 2 -->
+            <div class="col-12 col-md-4">
+              <div class="curso">
+                <div>
+                  <div class="imagen-curso verde">
+                    <svg
+                      width="46"
+                      height="46"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <rect
+                        x="2"
+                        y="2"
+                        width="20"
+                        height="8"
+                        rx="2"
+                        ry="2"
+                      ></rect>
+                      <rect
+                        x="2"
+                        y="14"
+                        width="20"
+                        height="8"
+                        rx="2"
+                        ry="2"
+                      ></rect>
+                      <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                      <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                    </svg>
+                  </div>
+                  <h5>Servizos en Rede</h5>
+                  <p>DHCP, DNS e Apache</p>
+                </div>
+                <div>
+                  <button
+                    class="btn btn-sm btn-curso"
+                    onclick="mostrarSeccion('cursos')"
+                  >
+                    Ver curso
+                  </button>
+                  <button class="btn btn-sm btn-col">col-4</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- CURSO 3 -->
+            <div class="col-12 col-md-4">
+              <div class="curso">
+                <div>
+                  <div class="imagen-curso naranja">
+                    <svg
+                      width="46"
+                      height="46"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <polyline points="16 18 22 12 16 6"></polyline>
+                      <polyline points="8 6 2 12 8 18"></polyline>
+                      <line x1="14" y1="4" x2="10" y2="20"></line>
+                    </svg>
+                  </div>
+                  <h5>Aplicacións Web</h5>
+                  <p>HTML, CSS e JS</p>
+                </div>
+                <div>
+                  <button
+                    class="btn btn-sm btn-curso"
+                    onclick="mostrarSeccion('cursos')"
+                  >
+                    Ver curso
+                  </button>
+                  <button class="btn btn-sm btn-col">col-4</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- ======================================================= -->
+      <!-- SECCIÓN 2: CURSOS (VACÍA PARA MERGE CON COMPAÑERO)      -->
+      <!-- ======================================================= -->
+      <div id="seccion-cursos" class="d-none"></div>
+
+      <!-- ======================================================= -->
+      <!-- SECCIÓN 3: CONTACTO (VACÍA PARA MERGE CON COMPAÑERO)    -->
+      <!-- ======================================================= -->
+      <div id="seccion-contacto" class="d-none"></div>
+
+      <!-- FOOTER -->
+      <footer>Footer - © 2026 FP Aulas</footer>
+    </div>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Script para cambiar entre Inicio, Cursos y Contacto -->
+    <script>
+      function mostrarSeccion(seccion) {
+        const secciones = ["inicio", "cursos", "contacto"];
+
+        secciones.forEach((id) => {
+          const bloque = document.getElementById("seccion-" + id);
+          const enlace = document.getElementById("nav-" + id);
+
+          if (id === seccion) {
+            bloque.classList.remove("d-none");
+            enlace.classList.add("active");
+          } else {
+            bloque.classList.add("d-none");
+            enlace.classList.remove("active");
+          }
+        });
+
+        const menuColapsable = document.getElementById("menu");
+        if (menuColapsable.classList.contains("show")) {
+          const bsCollapse = bootstrap.Collapse.getInstance(menuColapsable);
+          if (bsCollapse) bsCollapse.hide();
+        }
+      }
+    </script>
   </body>
 </html>

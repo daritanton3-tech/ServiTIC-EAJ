@@ -1,0 +1,356 @@
+body {
+  background-color: white;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.contenedor {
+  border: 2px solid #444;
+  border-radius: 20px;
+  padding: 12px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+/* NAVBAR */
+.navbar {
+  background-color: #b9dafa;
+  border: 1px solid #8bbbe5;
+  border-radius: 10px;
+  padding: 8px;
+}
+
+.navbar-brand {
+  background-color: #91cef5;
+  border: 1px solid #6bb5e8;
+  border-radius: 8px;
+  padding: 6px 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  color: #1e4e79;
+}
+
+.navbar-brand:hover {
+  color: #1e4e79;
+  background-color: #82c4ee;
+}
+
+.nav-link {
+  background-color: white;
+  border: 1px solid #aaa;
+  border-radius: 8px;
+  margin: 3px;
+  padding: 7px 15px !important;
+  color: #333;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.nav-link:hover {
+  background-color: #f0f7ff;
+  border-color: #70aee0;
+}
+
+.nav-link.active {
+  background-color: #438ac5;
+  border-color: #2f6fa3;
+  color: white !important;
+}
+
+.btn-entrar {
+  background-color: white;
+  border: 1px solid #70aee0;
+  color: #438ac5;
+  font-weight: 500;
+}
+
+.btn-entrar:hover {
+  background-color: #eef6fc;
+  color: #2c6ea5;
+}
+
+.btn-registro {
+  background-color: #a7efba;
+  border: 1px solid #64c982;
+  color: #319c55;
+  font-weight: 500;
+}
+
+.btn-registro:hover {
+  background-color: #8ee6a6;
+  color: #237c41;
+}
+
+/* PRESENTACION */
+.presentacion {
+  background-color: #f0f1f3;
+  border: 1px solid #aaa;
+  border-radius: 25px;
+  padding: 20px;
+  margin-top: 15px;
+}
+
+.imagen-principal {
+  background-color: #d3baff;
+  border: 1px solid #a77be9;
+  border-radius: 25px;
+  min-height: 130px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #6b3eb3;
+  padding: 15px;
+}
+
+.btn-comenzar {
+  background-color: #a9d8fa;
+  border: 1px solid #6bb5e8;
+  color: #2b6ca3;
+  font-weight: 500;
+}
+
+.btn-comenzar:hover {
+  background-color: #8ec9f5;
+}
+
+.btn-saber {
+  background-color: white;
+  border: 1px solid #70aee0;
+  color: #438ac5;
+  font-weight: 500;
+}
+
+.btn-saber:hover {
+  background-color: #f0f7ff;
+}
+
+/* TARJETAS DE CURSOS */
+.curso {
+  border: 1px solid #aaa;
+  border-radius: 20px;
+  padding: 14px;
+  height: 100%;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.imagen-curso {
+  height: 85px;
+  border-radius: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.azul {
+  background-color: #a9d8fa;
+  border: 1px solid #6bb5e8;
+  color: #276496;
+}
+
+.verde {
+  background-color: #a7efba;
+  border: 1px solid #64c982;
+  color: #237a3e;
+}
+
+.naranja {
+  background-color: #ffdda0;
+  border: 1px solid #e8b64e;
+  color: #9e6c0d;
+}
+
+.btn-curso {
+  background-color: #a9d8fa;
+  border: 1px solid #6bb5e8;
+  color: #2b6ca3;
+  font-weight: 500;
+}
+
+.btn-curso:hover {
+  background-color: #8ec9f5;
+}
+
+.btn-col {
+  background-color: #fff0b9;
+  border: 1px solid #e5bd52;
+  color: #9c7411;
+}
+
+/* FOOTER */
+footer {
+  background-color: #e9eaed;
+  border: 1px solid #aaa;
+  border-radius: 12px;
+  text-align: center;
+  padding: 10px;
+  margin-top: 15px;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+body {
+  background: linear-gradient(135deg, #eef5ff 0%, #fffdf5 100%);
+  min-height: 100vh;
+}
+
+/* Navegación */
+.nav-degradado {
+  background: linear-gradient(90deg, #cfe2ff, #e7f1ff 50%, #d1f7e0);
+  transition: box-shadow 0.3s ease;
+}
+.nav-degradado:hover {
+  box-shadow: 0 0.4rem 1rem rgba(13, 110, 253, 0.15);
+}
+.btn {
+  transition: transform 0.2s ease, background-color 0.25s ease, color 0.25s ease,
+    border-color 0.25s ease, box-shadow 0.25s ease;
+}
+.btn:hover {
+  transform: translateY(-2px);
+}
+.btn:active {
+  transform: translateY(0);
+}
+.btn-primary-subtle:hover {
+  background-color: #0d6efd;
+  color: #fff;
+  border-color: #0d6efd;
+  box-shadow: 0 0.4rem 0.9rem rgba(13, 110, 253, 0.3);
+}
+.btn-outline-primary:hover {
+  background-color: #0d6efd;
+  color: #fff;
+}
+.btn-outline-secondary:hover {
+  background-color: #6c757d;
+  color: #fff;
+}
+.btn-success {
+  background: linear-gradient(90deg, #198754, #20c997);
+  border: none;
+}
+.btn-success:hover {
+  box-shadow: 0 0.4rem 0.9rem rgba(25, 135, 84, 0.35);
+}
+.btn-success-subtle:hover {
+  background-color: #198754;
+  color: #fff;
+  border-color: #198754 !important;
+  box-shadow: 0 0.4rem 0.9rem rgba(25, 135, 84, 0.3);
+}
+
+/* Migas de pan */
+.breadcrumb a {
+  transition: color 0.2s ease;
+}
+.breadcrumb a:hover {
+  color: #0d6efd !important;
+}
+
+/* Categorías */
+.cabeceira-cat {
+  background: linear-gradient(90deg, #cfe2ff, #9ec5fe);
+}
+.cat-btn {
+  transition: background-color 0.25s ease, padding-left 0.25s ease,
+    color 0.25s ease;
+}
+.cat-btn:hover {
+  padding-left: 1.4rem;
+  background-color: #f1f7ff;
+}
+.cat-btn.cat-activa {
+  background: linear-gradient(90deg, #0d6efd, #4dabf7);
+  color: #fff;
+  font-weight: 600;
+}
+.cat-btn.cat-activa .badge {
+  background-color: #fff !important;
+  color: #0d6efd !important;
+  border-color: #fff !important;
+}
+.badge-cat {
+  transition: transform 0.25s ease;
+}
+.cat-btn:hover .badge-cat {
+  transform: scale(1.12);
+}
+
+/* Campos */
+.form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.2);
+  transition: box-shadow 0.25s ease, border-color 0.25s ease;
+}
+.form-check-input {
+  transition: background-color 0.2s ease, border-color 0.2s ease,
+    box-shadow 0.2s ease;
+  cursor: pointer;
+}
+.form-check-input:checked {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+}
+.form-check-input:focus {
+  box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+/* Tarjetas de curso */
+.curso .card {
+  border-top: 4px solid #0d6efd;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+.curso .card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 0.8rem 1.6rem rgba(13, 110, 253, 0.18);
+  border-color: #0d6efd;
+}
+.curso .card-title {
+  color: #084298;
+}
+.badge-nivel {
+  transition: transform 0.25s ease;
+}
+.curso .card:hover .badge-nivel {
+  transform: scale(1.08);
+}
+
+/* Modal */
+.modal-content {
+  animation: entrar 0.35s ease both;
+}
+.modal-header {
+  background: linear-gradient(90deg, #cfe2ff, #e7f1ff);
+}
+
+/* Animaciones de entrada */
+@keyframes entrar {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.entrar {
+  animation: entrar 0.45s ease both;
+}
+
+/* Sin animaciones para quien lo prefiera */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
